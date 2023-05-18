@@ -1,1 +1,1 @@
-> ## My explanations and resouces are in the sidebar on your right hand > > >
+> ## My explanations and resouces > > >
